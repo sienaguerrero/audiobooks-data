@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-12T21:52:32Z",
+  "generated": "2026-12-13T02:41:20Z",
   "counts": {
-    "total": 227,
-    "hours": 2237,
+    "total": 244,
+    "hours": 2442,
     "formats": {
-      "audible": 227
+      "audible": 244
     }
   },
   "audiobooks": [
@@ -270,6 +270,19 @@
       "acquired": "2021-09-27",
       "asin": "B07C8GVTB5",
       "cover": "covers/bad-blood.jpg",
+      "format_label": "Audible"
+    },
+    {
+      "id": "balkan-ghosts",
+      "title": "Balkan Ghosts",
+      "author": "Robert D. Kaplan",
+      "narrator": "Nigel Patterson",
+      "year": 2020,
+      "format": "audible",
+      "minutes": 776,
+      "acquired": "2025-06-24",
+      "asin": "1977364799",
+      "cover": "covers/balkan-ghosts.jpg",
       "format_label": "Audible"
     },
     {
@@ -680,6 +693,21 @@
       "format_label": "Audible"
     },
     {
+      "id": "children-of-time",
+      "title": "Children of Time",
+      "author": "Adrian Tchaikovsky",
+      "narrator": "Mel Hudson",
+      "year": 2017,
+      "format": "audible",
+      "minutes": 991,
+      "series": "Children of Time",
+      "series_number": "1",
+      "acquired": "2026-04-02",
+      "asin": "B071Y9TTHC",
+      "cover": "covers/children-of-time.jpg",
+      "format_label": "Audible"
+    },
+    {
       "id": "the-christmas-pact",
       "title": "The Christmas Pact",
       "author": "Vi Keeland, Penelope Ward",
@@ -842,6 +870,19 @@
       "format_label": "Audible"
     },
     {
+      "id": "designing-data-intensive-applications",
+      "title": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "narrator": "Benjamin Lange",
+      "year": 2021,
+      "format": "audible",
+      "minutes": 1256,
+      "acquired": "2026-01-05",
+      "asin": "B08VLGDK32",
+      "cover": "covers/designing-data-intensive-applications.jpg",
+      "format_label": "Audible"
+    },
+    {
       "id": "a-discourse-on-method",
       "title": "A Discourse on Method",
       "author": "René Descartes",
@@ -951,6 +992,19 @@
       "acquired": "2021-12-11",
       "asin": "B0716H7M7K",
       "cover": "covers/the-egg-and-other-stories.jpg",
+      "format_label": "Audible"
+    },
+    {
+      "id": "empire-of-ai",
+      "title": "Empire of AI",
+      "author": "Karen Hao",
+      "narrator": "Karen Hao",
+      "year": 2025,
+      "format": "audible",
+      "minutes": 1070,
+      "acquired": "2025-07-11",
+      "asin": "B0DR39GCQZ",
+      "cover": "covers/empire-of-ai.jpg",
       "format_label": "Audible"
     },
     {
@@ -1184,6 +1238,19 @@
       "format_label": "Audible"
     },
     {
+      "id": "the-god-of-the-woods",
+      "title": "The God of the Woods",
+      "author": "Liz Moore",
+      "narrator": "Saskia Maarleveld",
+      "year": 2024,
+      "format": "audible",
+      "minutes": 875,
+      "acquired": "2025-10-16",
+      "asin": "B0CLGLVBMH",
+      "cover": "covers/the-god-of-the-woods.jpg",
+      "format_label": "Audible"
+    },
+    {
       "id": "the-grapes-of-wrath",
       "title": "The Grapes of Wrath",
       "author": "John Steinbeck, Robert DeMott",
@@ -1304,6 +1371,19 @@
       "format_label": "Audible"
     },
     {
+      "id": "hello-i-want-to-die-please-fix-me",
+      "title": "Hello I Want to Die Please Fix Me",
+      "author": "Anna Mehler Paperny",
+      "narrator": "Kirsten Potter",
+      "year": 2020,
+      "format": "audible",
+      "minutes": 657,
+      "acquired": "2026-01-22",
+      "asin": "1705204422",
+      "cover": "covers/hello-i-want-to-die-please-fix-me.jpg",
+      "format_label": "Audible"
+    },
+    {
       "id": "high-achiever",
       "title": "High Achiever",
       "author": "Tiffany Jenkins",
@@ -1355,6 +1435,21 @@
       "acquired": "2024-01-31",
       "asin": "B0CGSXFQYY",
       "cover": "covers/house-of-flame-and-shadow.jpg",
+      "format_label": "Audible"
+    },
+    {
+      "id": "the-housemaid",
+      "title": "The Housemaid",
+      "author": "Freida McFadden",
+      "narrator": "Lauryn Allman",
+      "year": 2022,
+      "format": "audible",
+      "minutes": 586,
+      "series": "The Housemaid",
+      "series_number": "1",
+      "acquired": "2025-12-25",
+      "asin": "B09XRH26TS",
+      "cover": "covers/the-housemaid.jpg",
       "format_label": "Audible"
     },
     {
@@ -1649,6 +1744,19 @@
       "format_label": "Audible"
     },
     {
+      "id": "learn-japanese-with-paul-noble-for-beginners-complete-course",
+      "title": "Learn Japanese with Paul Noble for Beginners – Complete Course",
+      "author": "Paul Noble",
+      "narrator": "Paul Noble",
+      "year": 2021,
+      "format": "audible",
+      "minutes": 728,
+      "acquired": "2025-12-25",
+      "asin": "0008412537",
+      "cover": "covers/learn-japanese-with-paul-noble-for-beginners-complete-course.jpg",
+      "format_label": "Audible"
+    },
+    {
       "id": "learn-spanish-with-paul-noble-for-beginners-complete-course",
       "title": "Learn Spanish with Paul Noble for Beginners – Complete Course",
       "author": "Paul Noble",
@@ -1718,6 +1826,19 @@
       "format_label": "Audible"
     },
     {
+      "id": "listen-for-the-lie",
+      "title": "Listen for the Lie",
+      "author": "Amy Tintera",
+      "narrator": "January LaVoy, Will Damron",
+      "year": 2024,
+      "format": "audible",
+      "minutes": 558,
+      "acquired": "2025-04-18",
+      "asin": "B0C3PHN7SV",
+      "cover": "covers/listen-for-the-lie.jpg",
+      "format_label": "Audible"
+    },
+    {
       "id": "lock-in-narrated-by-wil-wheaton",
       "title": "Lock In (Narrated by Wil Wheaton)",
       "author": "John Scalzi",
@@ -1745,6 +1866,19 @@
       "acquired": "2021-11-18",
       "asin": "B098FGWLHJ",
       "cover": "covers/lost-planet-homicide.jpg",
+      "format_label": "Audible"
+    },
+    {
+      "id": "love-in-a-f-cked-up-world",
+      "title": "Love in a F*cked-Up World",
+      "author": "Dean Spade",
+      "narrator": "Dean Spade",
+      "year": 2025,
+      "format": "audible",
+      "minutes": 435,
+      "acquired": "2026-05-08",
+      "asin": "B0D4X2XYGY",
+      "cover": "covers/love-in-a-f-cked-up-world.jpg",
       "format_label": "Audible"
     },
     {
@@ -1932,6 +2066,20 @@
       "format_label": "Audible"
     },
     {
+      "id": "more-than-two-second-edition",
+      "title": "More than Two (Second Edition)",
+      "author": "Eve Rickert, Andrea Zanin, Dr. Kim TallBear - foreword and 1 more",
+      "narrator": "Eve Rickert, Andrea Zanin, Dr. Kim TallBear",
+      "year": 2025,
+      "format": "audible",
+      "minutes": 973,
+      "series": "A More Than Two Essentials Guide",
+      "acquired": "2026-07-31",
+      "asin": "B0F1DVHX6Z",
+      "cover": "covers/more-than-two-second-edition.jpg",
+      "format_label": "Audible"
+    },
+    {
       "id": "the-mueller-report",
       "title": "The Mueller Report",
       "author": "Robert S. Mueller III, Special Counsel's Office U.S. Department of Justice",
@@ -2061,6 +2209,19 @@
       "acquired": "2023-01-18",
       "asin": "B004TNLOV8",
       "cover": "covers/of-mice-and-men.jpg",
+      "format_label": "Audible"
+    },
+    {
+      "id": "on-tyranny",
+      "title": "On Tyranny",
+      "author": "Timothy Snyder",
+      "narrator": "Timothy Snyder",
+      "year": 2017,
+      "format": "audible",
+      "minutes": 107,
+      "acquired": "2025-05-09",
+      "asin": "B06W9LYZXS",
+      "cover": "covers/on-tyranny.jpg",
       "format_label": "Audible"
     },
     {
@@ -2207,6 +2368,19 @@
       "acquired": "2019-06-10",
       "asin": "B00CYKDYBQ",
       "cover": "covers/the-power-of-vulnerability.jpg",
+      "format_label": "Audible"
+    },
+    {
+      "id": "the-pragmatic-programmer-20th-anniversary-edition-2nd-edition",
+      "title": "The Pragmatic Programmer: 20th Anniversary Edition, 2nd Edition",
+      "author": "David Thomas, Andrew Hunt",
+      "narrator": "Anna Katarina",
+      "year": 2019,
+      "format": "audible",
+      "minutes": 595,
+      "acquired": "2025-12-18",
+      "asin": "B0833FMYH9",
+      "cover": "covers/the-pragmatic-programmer-20th-anniversary-edition-2nd-edition.jpg",
       "format_label": "Audible"
     },
     {
@@ -2519,6 +2693,19 @@
       "acquired": "2020-06-28",
       "asin": "B002V0KFPW",
       "cover": "covers/a-short-history-of-nearly-everything.jpg",
+      "format_label": "Audible"
+    },
+    {
+      "id": "a-short-stay-in-hell",
+      "title": "A Short Stay in Hell",
+      "author": "Steven L. Peck",
+      "narrator": "Sergei Burbank",
+      "year": 2012,
+      "format": "audible",
+      "minutes": 162,
+      "acquired": "2025-04-18",
+      "asin": "B00892QB6S",
+      "cover": "covers/a-short-stay-in-hell.jpg",
       "format_label": "Audible"
     },
     {
@@ -2890,6 +3077,19 @@
       "format_label": "Audible"
     },
     {
+      "id": "the-waitress",
+      "title": "The Waitress",
+      "author": "K. L. Slater",
+      "narrator": "Claudia Jessie",
+      "year": 2025,
+      "format": "audible",
+      "minutes": 476,
+      "acquired": "2025-12-25",
+      "asin": "B0F3JP1P9Y",
+      "cover": "covers/the-waitress.jpg",
+      "format_label": "Audible"
+    },
+    {
       "id": "welcome-to-my-panic",
       "title": "Welcome to My Panic",
       "author": "Billie Joe Armstrong",
@@ -2901,6 +3101,19 @@
       "acquired": "2021-04-27",
       "asin": "B0929HF74W",
       "cover": "covers/welcome-to-my-panic.jpg",
+      "format_label": "Audible"
+    },
+    {
+      "id": "what-if-we-get-it-right",
+      "title": "What If We Get It Right?",
+      "author": "Ayana Elizabeth Johnson",
+      "narrator": "Ayana Elizabeth Johnson, Ayisha Siddiqa, Jacqueline Woodson and 2 more",
+      "year": 2024,
+      "format": "audible",
+      "minutes": 1479,
+      "acquired": "2026-04-13",
+      "asin": "B0BWSKZTW9",
+      "cover": "covers/what-if-we-get-it-right.jpg",
       "format_label": "Audible"
     },
     {
@@ -2927,6 +3140,19 @@
       "acquired": "2020-12-21",
       "asin": "B0191YTGI2",
       "cover": "covers/when-breath-becomes-air.jpg",
+      "format_label": "Audible"
+    },
+    {
+      "id": "when-mckinsey-comes-to-town",
+      "title": "When McKinsey Comes to Town",
+      "author": "Walt Bogdanich, Michael Forsythe",
+      "narrator": "Ari Fliakos",
+      "year": 2022,
+      "format": "audible",
+      "minutes": 606,
+      "acquired": "2025-05-27",
+      "asin": "B09W371S8Z",
+      "cover": "covers/when-mckinsey-comes-to-town.jpg",
       "format_label": "Audible"
     },
     {
