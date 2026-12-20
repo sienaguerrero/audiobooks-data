@@ -1,26 +1,13 @@
 {
-  "generated": "2026-12-14T03:50:36Z",
+  "generated": "2026-12-20T05:20:37Z",
   "counts": {
-    "total": 244,
-    "hours": 2442,
+    "total": 212,
+    "hours": 2109,
     "formats": {
-      "audible": 244
+      "audible": 212
     }
   },
   "audiobooks": [
-    {
-      "id": "1984",
-      "title": "1984",
-      "author": "George Orwell",
-      "narrator": "Simon Prebble",
-      "year": 2006,
-      "format": "audible",
-      "minutes": 682,
-      "acquired": "2021-01-05",
-      "asin": "B002V19RO6",
-      "cover": "covers/1984.jpg",
-      "format_label": "Audible"
-    },
     {
       "id": "the-3-day-effect",
       "title": "The 3-Day Effect",
@@ -117,6 +104,19 @@
       "format_label": "Audible"
     },
     {
+      "id": "almost-life",
+      "title": "Almost Life",
+      "author": "Kiran Millwood Hargrave",
+      "narrator": "Patricia Allison",
+      "year": 2026,
+      "format": "audible",
+      "minutes": 883,
+      "acquired": "2026-12-20",
+      "asin": "B0G4ZR9GDR",
+      "cover": "covers/almost-life.jpg",
+      "format_label": "Audible"
+    },
+    {
       "id": "american-kingpin",
       "title": "American Kingpin",
       "author": "Nick Bilton",
@@ -208,19 +208,6 @@
       "format_label": "Audible"
     },
     {
-      "id": "atom-land",
-      "title": "Atom Land",
-      "author": "Jon Butterworth",
-      "narrator": "Wayne Forester",
-      "year": 2018,
-      "format": "audible",
-      "minutes": 395,
-      "acquired": "2020-11-05",
-      "asin": "B07BC68XG8",
-      "cover": "covers/atom-land.jpg",
-      "format_label": "Audible"
-    },
-    {
       "id": "atomic-adventures",
       "title": "Atomic Adventures",
       "author": "James Mahaffey",
@@ -247,19 +234,6 @@
       "format_label": "Audible"
     },
     {
-      "id": "babylon",
-      "title": "Babylon",
-      "author": "Paul Kriwaczek",
-      "narrator": "Derek Perkins",
-      "year": 2019,
-      "format": "audible",
-      "minutes": 721,
-      "acquired": "2025-01-10",
-      "asin": "1541404580",
-      "cover": "covers/babylon.jpg",
-      "format_label": "Audible"
-    },
-    {
       "id": "bad-blood",
       "title": "Bad Blood",
       "author": "John Carreyrou",
@@ -270,19 +244,6 @@
       "acquired": "2021-09-27",
       "asin": "B07C8GVTB5",
       "cover": "covers/bad-blood.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "balkan-ghosts",
-      "title": "Balkan Ghosts",
-      "author": "Robert D. Kaplan",
-      "narrator": "Nigel Patterson",
-      "year": 2020,
-      "format": "audible",
-      "minutes": 776,
-      "acquired": "2025-06-24",
-      "asin": "1977364799",
-      "cover": "covers/balkan-ghosts.jpg",
       "format_label": "Audible"
     },
     {
@@ -446,32 +407,6 @@
       "format_label": "Audible"
     },
     {
-      "id": "the-boy-in-the-cellar",
-      "title": "The Boy in the Cellar",
-      "author": "Stephen Smith",
-      "narrator": "Oliver J. Hembrough",
-      "year": 2019,
-      "format": "audible",
-      "minutes": 552,
-      "acquired": "2021-12-02",
-      "asin": "1789462614",
-      "cover": "covers/the-boy-in-the-cellar.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "braiding-sweetgrass",
-      "title": "Braiding Sweetgrass",
-      "author": "Robin Wall Kimmerer",
-      "narrator": "Robin Wall Kimmerer",
-      "year": 2015,
-      "format": "audible",
-      "minutes": 1004,
-      "acquired": "2023-04-14",
-      "asin": "B01H478VR0",
-      "cover": "covers/braiding-sweetgrass.jpg",
-      "format_label": "Audible"
-    },
-    {
       "id": "brain-on-fire",
       "title": "Brain on Fire",
       "author": "Susannah Cahalan",
@@ -482,19 +417,6 @@
       "acquired": "2025-01-19",
       "asin": "1797112880",
       "cover": "covers/brain-on-fire.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "brave-new-world",
-      "title": "Brave New World",
-      "author": "Aldous Huxley",
-      "narrator": "Michael York",
-      "year": 2008,
-      "format": "audible",
-      "minutes": 480,
-      "acquired": "2021-01-05",
-      "asin": "B002V1BVK4",
-      "cover": "covers/brave-new-world.jpg",
       "format_label": "Audible"
     },
     {
@@ -521,19 +443,6 @@
       "acquired": "2019-12-21",
       "asin": "B08129DD1H",
       "cover": "covers/buried-deep.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "burning-the-sky",
-      "title": "Burning the Sky",
-      "author": "Mark Wolverton",
-      "narrator": "John Lescault",
-      "year": 2018,
-      "format": "audible",
-      "minutes": 485,
-      "acquired": "2020-09-19",
-      "asin": "B07L6PVNSR",
-      "cover": "covers/burning-the-sky.jpg",
       "format_label": "Audible"
     },
     {
@@ -628,19 +537,6 @@
       "format_label": "Audible"
     },
     {
-      "id": "the-cases-that-haunt-us",
-      "title": "The Cases That Haunt Us",
-      "author": "John Douglas, Mark Olshaker",
-      "narrator": "Malcolm Hillgartner",
-      "year": 2016,
-      "format": "audible",
-      "minutes": 860,
-      "acquired": "2021-03-19",
-      "asin": "B01M9G1I6X",
-      "cover": "covers/the-cases-that-haunt-us.jpg",
-      "format_label": "Audible"
-    },
-    {
       "id": "cat-s-cradle",
       "title": "Cat's Cradle",
       "author": "Kurt Vonnegut",
@@ -718,32 +614,6 @@
       "acquired": "2019-12-21",
       "asin": "B07YYMW9ZZ",
       "cover": "covers/the-christmas-pact.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "the-compound-effect",
-      "title": "The Compound Effect",
-      "author": "Darren Hardy",
-      "narrator": "Darren Hardy",
-      "year": 2019,
-      "format": "audible",
-      "minutes": 284,
-      "acquired": "2021-07-02",
-      "asin": "1982648066",
-      "cover": "covers/the-compound-effect.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "crazy-love",
-      "title": "Crazy Love",
-      "author": "Leslie Morgan Steiner",
-      "narrator": "Tanya Eby Sirois",
-      "year": 2009,
-      "format": "audible",
-      "minutes": 524,
-      "acquired": "2021-07-01",
-      "asin": "B002V5CPRS",
-      "cover": "covers/crazy-love.jpg",
       "format_label": "Audible"
     },
     {
@@ -883,19 +753,6 @@
       "format_label": "Audible"
     },
     {
-      "id": "a-discourse-on-method",
-      "title": "A Discourse on Method",
-      "author": "René Descartes",
-      "narrator": "James Adams",
-      "year": 2009,
-      "format": "audible",
-      "minutes": 487,
-      "acquired": "2020-08-26",
-      "asin": "B0036GMF6W",
-      "cover": "covers/a-discourse-on-method.jpg",
-      "format_label": "Audible"
-    },
-    {
       "id": "the-dispatcher",
       "title": "The Dispatcher",
       "author": "John Scalzi",
@@ -921,21 +778,6 @@
       "acquired": "2020-09-16",
       "asin": "B00V75AIR2",
       "cover": "covers/down-the-rabbit-hole.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "dragon-blood-omnibus",
-      "title": "Dragon Blood - Omnibus",
-      "author": "Lindsay Buroker",
-      "narrator": "Caitlin Davies",
-      "year": 2015,
-      "format": "audible",
-      "minutes": 1654,
-      "series": "Dragon Blood",
-      "series_number": "1-3",
-      "acquired": "2021-07-02",
-      "asin": "B00WKNCP0I",
-      "cover": "covers/dragon-blood-omnibus.jpg",
       "format_label": "Audible"
     },
     {
@@ -1031,19 +873,6 @@
       "acquired": "2020-08-22",
       "asin": "B07H7TT7GM",
       "cover": "covers/evil-has-a-name.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "face",
-      "title": "Face",
-      "author": "Justine Bateman",
-      "narrator": "Justine Bateman",
-      "year": 2021,
-      "format": "audible",
-      "minutes": 326,
-      "acquired": "2022-07-05",
-      "asin": "B0937LKZCM",
-      "cover": "covers/face.jpg",
       "format_label": "Audible"
     },
     {
@@ -1212,19 +1041,6 @@
       "format_label": "Audible"
     },
     {
-      "id": "girl-walks-out-of-a-bar",
-      "title": "Girl Walks Out of a Bar",
-      "author": "Lisa F. Smith",
-      "narrator": "Hillary Huber",
-      "year": 2016,
-      "format": "audible",
-      "minutes": 527,
-      "acquired": "2020-10-20",
-      "asin": "B01NAAH5VD",
-      "cover": "covers/girl-walks-out-of-a-bar.jpg",
-      "format_label": "Audible"
-    },
-    {
       "id": "the-god-of-small-things",
       "title": "The God of Small Things",
       "author": "Arundhati Roy",
@@ -1356,21 +1172,6 @@
       "format_label": "Audible"
     },
     {
-      "id": "hell-divers",
-      "title": "Hell Divers",
-      "author": "Nicholas Sansbury Smith",
-      "narrator": "R.C. Bray",
-      "year": 2016,
-      "format": "audible",
-      "minutes": 611,
-      "series": "Hell Divers",
-      "series_number": "1",
-      "acquired": "2022-06-19",
-      "asin": "B01E97TPPA",
-      "cover": "covers/hell-divers.jpg",
-      "format_label": "Audible"
-    },
-    {
       "id": "hello-i-want-to-die-please-fix-me",
       "title": "Hello I Want to Die Please Fix Me",
       "author": "Anna Mehler Paperny",
@@ -1394,19 +1195,6 @@
       "acquired": "2020-10-12",
       "asin": "0593154592",
       "cover": "covers/high-achiever.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "a-higher-call",
-      "title": "A Higher Call",
-      "author": "Adam Makos",
-      "narrator": "Robertson Dean",
-      "year": 2013,
-      "format": "audible",
-      "minutes": 802,
-      "acquired": "2022-06-19",
-      "asin": "B00BH5BOCU",
-      "cover": "covers/a-higher-call.jpg",
       "format_label": "Audible"
     },
     {
@@ -1490,19 +1278,6 @@
       "acquired": "2024-05-04",
       "asin": "1250227852",
       "cover": "covers/the-hundred-years-war-on-palestine.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "the-hush",
-      "title": "The Hush",
-      "author": "Sara Foster",
-      "narrator": "Tamala Shelton, Cathi Ogden",
-      "year": 2021,
-      "format": "audible",
-      "minutes": 777,
-      "acquired": "2022-06-22",
-      "asin": "1665106832",
-      "cover": "covers/the-hush.jpg",
       "format_label": "Audible"
     },
     {
@@ -1650,19 +1425,6 @@
       "acquired": "2020-07-24",
       "asin": "B002V0QF9M",
       "cover": "covers/into-thin-air.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "invisible-women",
-      "title": "Invisible Women",
-      "author": "Caroline Criado Perez",
-      "narrator": "Caroline Criado Perez",
-      "year": 2019,
-      "format": "audible",
-      "minutes": 565,
-      "acquired": "2020-08-24",
-      "asin": "1982699388",
-      "cover": "covers/invisible-women.jpg",
       "format_label": "Audible"
     },
     {
@@ -1922,46 +1684,6 @@
       "format_label": "Audible"
     },
     {
-      "id": "the-martian",
-      "title": "The Martian",
-      "author": "Andy Weir",
-      "narrator": "Wil Wheaton",
-      "year": 2020,
-      "format": "audible",
-      "minutes": 659,
-      "acquired": "2021-07-02",
-      "asin": "B082BHJMFF",
-      "cover": "covers/the-martian.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "mathematics-for-human-flourishing",
-      "title": "Mathematics for Human Flourishing",
-      "author": "Francis Su, Christopher Jackson - contributor",
-      "narrator": "David Sadzin",
-      "year": 2020,
-      "format": "audible",
-      "minutes": 412,
-      "acquired": "2024-07-22",
-      "asin": "170522380X",
-      "cover": "covers/mathematics-for-human-flourishing.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "maya-to-aztec-ancient-mesoamerica-revealed",
-      "title": "Maya to Aztec: Ancient Mesoamerica Revealed",
-      "author": "Edwin Barnhart, The Great Courses",
-      "narrator": "Edwin Barnhart",
-      "year": 2015,
-      "format": "audible",
-      "minutes": 1395,
-      "series": "The Great Courses: Ancient History",
-      "acquired": "2023-12-19",
-      "asin": "B00TKIYO46",
-      "cover": "covers/maya-to-aztec-ancient-mesoamerica-revealed.jpg",
-      "format_label": "Audible"
-    },
-    {
       "id": "maybe-you-should-talk-to-someone",
       "title": "Maybe You Should Talk to Someone",
       "author": "Lori Gottlieb",
@@ -2147,19 +1869,6 @@
       "format_label": "Audible"
     },
     {
-      "id": "the-new-confessions-of-an-economic-hit-man",
-      "title": "The New Confessions of an Economic Hit Man",
-      "author": "John Perkins",
-      "narrator": "Tom Taylorson",
-      "year": 2016,
-      "format": "audible",
-      "minutes": 742,
-      "acquired": "2022-03-08",
-      "asin": "B019G197DE",
-      "cover": "covers/the-new-confessions-of-an-economic-hit-man.jpg",
-      "format_label": "Audible"
-    },
-    {
       "id": "nexus",
       "title": "Nexus",
       "author": "Yuval Noah Harari",
@@ -2262,47 +1971,6 @@
       "acquired": "2019-09-09",
       "asin": "B002UZDRK8",
       "cover": "covers/outliers.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "pandora-s-lab",
-      "title": "Pandora’s Lab",
-      "author": "Paul A. Offit MD",
-      "narrator": "Greg Tremblay",
-      "year": 2017,
-      "format": "audible",
-      "minutes": 471,
-      "acquired": "2022-03-08",
-      "asin": "B06XGJXWL3",
-      "cover": "covers/pandora-s-lab.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "parable-of-the-sower",
-      "title": "Parable of the Sower",
-      "author": "Octavia E. Butler",
-      "narrator": "Lynne Thigpen",
-      "year": 2009,
-      "format": "audible",
-      "minutes": 720,
-      "series": "Earthseed",
-      "series_number": "1",
-      "acquired": "2024-08-19",
-      "asin": "B002V0PQ4C",
-      "cover": "covers/parable-of-the-sower.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "peace-is-every-step",
-      "title": "Peace Is Every Step",
-      "author": "Thich Nhat Hanh",
-      "narrator": "Edoardo Ballerini",
-      "year": 2015,
-      "format": "audible",
-      "minutes": 209,
-      "acquired": "2024-07-22",
-      "asin": "B00WVGB7O4",
-      "cover": "covers/peace-is-every-step.jpg",
       "format_label": "Audible"
     },
     {
@@ -2438,19 +2106,6 @@
       "format_label": "Audible"
     },
     {
-      "id": "the-queen-s-gambit",
-      "title": "The Queen's Gambit",
-      "author": "Walter Tevis",
-      "narrator": "Amy Landon",
-      "year": 2018,
-      "format": "audible",
-      "minutes": 710,
-      "acquired": "2021-01-05",
-      "asin": "B07KX52L88",
-      "cover": "covers/the-queen-s-gambit.jpg",
-      "format_label": "Audible"
-    },
-    {
       "id": "quiet",
       "title": "Quiet",
       "author": "Susan Cain",
@@ -2570,21 +2225,6 @@
       "acquired": "2024-11-08",
       "asin": "B0741G911Q",
       "cover": "covers/sapiens.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "the-scholar",
-      "title": "The Scholar",
-      "author": "Dervla McTiernan",
-      "narrator": "Aoife McMahon",
-      "year": 2019,
-      "format": "audible",
-      "minutes": 619,
-      "series": "The Cormac Reilly Series",
-      "series_number": "2",
-      "acquired": "2022-03-08",
-      "asin": "B07L44RHCT",
-      "cover": "covers/the-scholar.jpg",
       "format_label": "Audible"
     },
     {
@@ -2826,19 +2466,6 @@
       "format_label": "Audible"
     },
     {
-      "id": "surely-you-re-joking-mr-feynman",
-      "title": "Surely You're Joking, Mr. Feynman!",
-      "author": "Richard P. Feynman",
-      "narrator": "Raymond Todd",
-      "year": 1998,
-      "format": "audible",
-      "minutes": 691,
-      "acquired": "2020-12-21",
-      "asin": "B002V5D7IE",
-      "cover": "covers/surely-you-re-joking-mr-feynman.jpg",
-      "format_label": "Audible"
-    },
-    {
       "id": "talking-to-strangers",
       "title": "Talking to Strangers",
       "author": "Malcolm Gladwell",
@@ -3012,19 +2639,6 @@
       "format_label": "Audible"
     },
     {
-      "id": "the-trials-of-walter-ogrod",
-      "title": "The Trials of Walter Ogrod",
-      "author": "Thomas Lowenstein",
-      "narrator": "Chris Andrew Ciulla",
-      "year": 2017,
-      "format": "audible",
-      "minutes": 647,
-      "acquired": "2021-07-01",
-      "asin": "B06XPKDBTY",
-      "cover": "covers/the-trials-of-walter-ogrod.jpg",
-      "format_label": "Audible"
-    },
-    {
       "id": "troublemaker",
       "title": "Troublemaker",
       "author": "Leah Remini",
@@ -3038,19 +2652,6 @@
       "format_label": "Audible"
     },
     {
-      "id": "unf-k-your-brain",
-      "title": "Unf--k Your Brain",
-      "author": "Faith G. Harper PhD LPC-S ACS ACN",
-      "narrator": "Faith G. Harper PhD LPC-S ACS ACN",
-      "year": 2018,
-      "format": "audible",
-      "minutes": 219,
-      "acquired": "2021-05-20",
-      "asin": "B07BBVWZH2",
-      "cover": "covers/unf-k-your-brain.jpg",
-      "format_label": "Audible"
-    },
-    {
       "id": "unmasking-autism",
       "title": "Unmasking Autism",
       "author": "Devon Price PhD",
@@ -3061,19 +2662,6 @@
       "acquired": "2023-04-14",
       "asin": "0593507355",
       "cover": "covers/unmasking-autism.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "verity",
-      "title": "Verity",
-      "author": "Colleen Hoover",
-      "narrator": "Vanessa Johansson, Amy Landon",
-      "year": 2019,
-      "format": "audible",
-      "minutes": 490,
-      "acquired": "2022-09-13",
-      "asin": "B07Q769RZS",
-      "cover": "covers/verity.jpg",
       "format_label": "Audible"
     },
     {
@@ -3114,19 +2702,6 @@
       "acquired": "2026-04-13",
       "asin": "B0BWSKZTW9",
       "cover": "covers/what-if-we-get-it-right.jpg",
-      "format_label": "Audible"
-    },
-    {
-      "id": "what-if",
-      "title": "What If?",
-      "author": "Randall Munroe",
-      "narrator": "Wil Wheaton",
-      "year": 2014,
-      "format": "audible",
-      "minutes": 396,
-      "acquired": "2022-03-08",
-      "asin": "B00LV6V4UW",
-      "cover": "covers/what-if.jpg",
       "format_label": "Audible"
     },
     {
